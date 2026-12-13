@@ -26,6 +26,7 @@ import json
 import time
 from collections.abc import Sequence
 from concurrent.futures import ProcessPoolExecutor
+from contextlib import nullcontext
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -37,6 +38,7 @@ from agents.base import TrucoAgent
 from agents.determinized_von_neumann_agent import DeterminizedVonNeumannAgent
 from agents.random_agent import RandomAgent
 from agents.rl_agent import RLAgent
+from agents.system_one_agent import SystemOneAgent, ollama_gpu_lock, provenance
 from agents.threshold_agent import ThresholdAgent
 from agents.von_neumann_agent import OmniscientVonNeumannAgent
 from engine.match import TrucoMatch
@@ -68,6 +70,9 @@ VON_NEUMANN = "vonneumann_omniscient"
 LEGACY_VON_NEUMANN = "vonneumann"
 VON_NEUMANN_DET = "vonneumann_determinized"  # the fair (determinized) variant
 VN_ROLLOUTS = 20  # as in exp 009 (benchmark.py default)
+# exp 015: System One decision models (Ollama /v1/systemone), roster name -> Ollama tag.
+# One model on the 6 GB GPU at a time, so a pairing may hold at most one of them.
+SYSTEM_ONE = {"s1_laya": "laya-8k", "s1_tev1_0.8b": "tev1:0.8b", "s1_tev1_4b": "tev1:4b"}
 
 
 @dataclass(slots=True)
@@ -132,6 +137,11 @@ def _triplet(
         return [OmniscientVonNeumannAgent(n_rollouts=VN_ROLLOUTS, seed=seed + o) for o in offsets]
     if name == VON_NEUMANN_DET:
         return [DeterminizedVonNeumannAgent(n_rollouts=VN_ROLLOUTS, seed=seed + o) for o in offsets]
+    if name in SYSTEM_ONE:
+        # one agent for the 3 seats, like the RL arm; built per pairing so its choice counts
+        # are this pairing's. Seeded: the option order is shuffled per decision (log 015).
+        s1 = SystemOneAgent(SYSTEM_ONE[name], seed=seed + offsets[0])
+        return [s1, s1, s1]
     rl = _rl_agent(ckpt_root / manifest[name]["path"])
     return [rl, rl, rl]
 
@@ -175,6 +185,17 @@ def make_play(manifest: dict[str, dict[str, Any]], ckpt_root: Path):
                     i / (time.perf_counter() - t0),
                 )
         logger.info("%s__vs__%s winners_sha256=%s", a, b, winners_sha256(winners))
+        for name in (a, b):
+            agent = role_agents[name][0]
+            if isinstance(agent, SystemOneAgent):
+                logger.info(
+                    "%s__vs__%s %s: %d model calls, choices %s",
+                    a,
+                    b,
+                    name,
+                    agent.calls,
+                    json.dumps(dict(agent.choices.most_common())),
+                )
         return winners
 
     return play
@@ -189,6 +210,17 @@ def _worker_init() -> None:
 def play_pairing(task: tuple[str, str, LeagueConfig]) -> str:
     a, b, cfg = task
     manifest = load_manifest(cfg.manifest)
+    s1 = [SYSTEM_ONE[x] for x in (a, b) if x in SYSTEM_ONE]
+    if len(s1) > 1:
+        raise ValueError(f"{a} vs {b}: two System One models would swap on the GPU every call")
+    with ollama_gpu_lock(s1[0]) if s1 else nullcontext():
+        _run_one_pairing(a, b, cfg, manifest)
+    return f"{a}__vs__{b}"
+
+
+def _run_one_pairing(
+    a: str, b: str, cfg: LeagueConfig, manifest: dict[str, dict[str, Any]]
+) -> None:
     run_pairing(
         a,
         b,
@@ -200,7 +232,6 @@ def play_pairing(task: tuple[str, str, LeagueConfig]) -> str:
         results_dir=cfg.results_dir,
         name=cfg.name,
     )
-    return f"{a}__vs__{b}"
 
 
 def pending_pairings(
@@ -222,6 +253,14 @@ def run(cfg: LeagueConfig) -> None:
     manifest = load_manifest(cfg.manifest)
     verify_manifest(manifest, cfg.ckpt_root)
     todo = pending_pairings(cfg, manifest)
+    s1_names = sorted({x for p in todo for x in p if x in SYSTEM_ONE})
+    if s1_names:
+        if cfg.workers != 1:
+            raise ValueError("System One pairings share one GPU: run them with --workers 1")
+        meta = cfg.results_dir / f"{cfg.name}-systemone-provenance.json"
+        meta.parent.mkdir(parents=True, exist_ok=True)
+        meta.write_text(json.dumps(provenance({n: SYSTEM_ONE[n] for n in s1_names}), indent=2))
+        logger.info("System One provenance written to %s", meta)
     logger.info(
         "league %s: %d pairings to play (n=%d, seed=%d, workers=%d)",
         cfg.name,
@@ -282,7 +321,8 @@ def main() -> None:
                 default=",".join(BASELINES),
                 help=(
                     "comma list of non-checkpoint agents "
-                    "(threshold, random, vonneumann_omniscient, vonneumann_determinized; "
+                    "(threshold, random, vonneumann_omniscient, vonneumann_determinized, "
+                    f"{', '.join(SYSTEM_ONE)}; "
                     "vonneumann is an alias of vonneumann_omniscient)"
                 ),
             )

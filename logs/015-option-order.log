@@ -1,0 +1,18 @@
+2026-12-13 14:32:02,892 INFO     option_order_015 — laya-8k: 10 hands, 41 decisions
+2026-12-13 14:32:06,727 INFO     option_order_015 — laya-8k: 20 hands, 85 decisions
+2026-12-13 14:32:10,247 INFO     option_order_015 — laya-8k: 30 hands, 127 decisions
+2026-12-13 14:32:12,993 INFO     option_order_015 — laya-8k: 40 hands, 161 decisions
+2026-12-13 14:32:16,513 INFO     option_order_015 — laya-8k: {"decisions": 201, "flip_rate": 0.6169154228855721, "first_listed_rate_fwd": 0.11442786069651742, "first_listed_rate_rev": 0.3482587064676617, "last_listed_rate_fwd": 0.29850746268656714, "uniform_first_rate": 0.20975533587473888, "mean_options": 5.432835820895522, "by_phase": {"your turn in a trick: play a card, make a call, or leave": {"n": 139, "flips": 88}, "an envido call is waiting for an answer": {"n": 5, "flips": 5}, "a truco call is waiting for an answer": {"n": 40, "flips": 23}, "flor contest: decide whether to envite": {"n": 17, "flips": 8}}}
+2026-12-13 14:34:23,758 INFO     agents.system_one_agent — waiting for Ollama to unload ['tev1:4b']
+2026-12-13 14:34:33,761 INFO     agents.system_one_agent — waiting for Ollama to unload ['tev1:4b']
+2026-12-13 14:34:43,762 INFO     agents.system_one_agent — waiting for Ollama to unload ['tev1:4b']
+2026-12-13 14:34:53,765 INFO     agents.system_one_agent — waiting for Ollama to unload ['tev1:4b']
+2026-12-13 14:35:03,767 INFO     agents.system_one_agent — waiting for Ollama to unload ['tev1:4b']
+2026-12-13 14:35:13,768 INFO     agents.system_one_agent — waiting for Ollama to unload ['tev1:4b']
+2026-12-13 14:35:45,723 INFO     option_order_015 — tev1:0.8b: 10 hands, 57 decisions
+2026-12-13 14:35:52,504 INFO     option_order_015 — tev1:0.8b: 20 hands, 120 decisions
+2026-12-13 14:36:00,618 INFO     option_order_015 — tev1:0.8b: 30 hands, 196 decisions
+2026-12-13 14:36:02,367 INFO     option_order_015 — tev1:0.8b: {"decisions": 204, "flip_rate": 0.3235294117647059, "first_listed_rate_fwd": 0.0, "first_listed_rate_rev": 0.20098039215686275, "last_listed_rate_fwd": 0.20588235294117646, "uniform_first_rate": 0.20845747389865038, "mean_options": 5.294117647058823, "by_phase": {"your turn in a trick: play a card, make a call, or leave": {"n": 168, "flips": 58}, "a truco call is waiting for an answer": {"n": 28, "flips": 0}, "flor contest: decide whether to envite": {"n": 8, "flips": 8}}}
+2026-12-13 14:37:09,181 INFO     option_order_015 — tev1:4b: 10 hands, 63 decisions
+2026-12-13 14:38:37,250 INFO     option_order_015 — tev1:4b: 20 hands, 151 decisions
+2026-12-13 14:39:28,851 INFO     option_order_015 — tev1:4b: {"decisions": 202, "flip_rate": 0.3217821782178218, "first_listed_rate_fwd": 0.054455445544554455, "first_listed_rate_rev": 0.24752475247524752, "last_listed_rate_fwd": 0.3118811881188119, "uniform_first_rate": 0.2040932664695041, "mean_options": 5.311881188118812, "by_phase": {"your turn in a trick: play a card, make a call, or leave": {"n": 163, "flips": 52}, "a truco call is waiting for an answer": {"n": 26, "flips": 8}, "flor contest: decide whether to envite": {"n": 9, "flips": 1}, "an envido call is waiting for an answer": {"n": 4, "flips": 4}}}

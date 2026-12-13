@@ -1,0 +1,235 @@
+{
+  "git_commit": "ba4f22b4ba1bee870ab35d5850b083e64c2885e3",
+  "generated_at": "2026-11-29T04:16:42.488915+00:00",
+  "experiment": "league",
+  "anchor": "threshold",
+  "anchor_rating": 0.0,
+  "prior_draws": 1.0,
+  "n_bootstrap": 1000,
+  "bootstrap_seed": 0,
+  "alpha": 0.05,
+  "agents": [
+    "random",
+    "s1_laya",
+    "s1_tev1_0.8b",
+    "s1_tev1_4b",
+    "threshold"
+  ],
+  "ratings": {
+    "threshold": {
+      "elo": 0.0,
+      "elo_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "s1_laya": {
+      "elo": -132.91514800405972,
+      "elo_ci": [
+        -262.17698786315816,
+        -6.699307887985744
+      ]
+    },
+    "s1_tev1_0.8b": {
+      "elo": -152.01303661991454,
+      "elo_ci": [
+        -273.77651323127577,
+        -26.644580165223623
+      ]
+    },
+    "s1_tev1_4b": {
+      "elo": -229.84576218912784,
+      "elo_ci": [
+        -347.0525338560319,
+        -104.76831508192952
+      ]
+    },
+    "random": {
+      "elo": -265.8302960150444,
+      "elo_ci": [
+        -367.5933479111315,
+        -152.84593494626247
+      ]
+    }
+  },
+  "matrix": {
+    "random__vs__s1_laya": {
+      "wins": 7,
+      "losses": 13,
+      "n_decisive": 20,
+      "win_rate": 0.35,
+      "win_rate_wilson_ci": [
+        0.18119182410108206,
+        0.5671457233147637
+      ],
+      "bt_predicted": 0.3175354548904059,
+      "residual": 0.03246454510959407
+    },
+    "random__vs__s1_tev1_0.8b": {
+      "wins": 6,
+      "losses": 14,
+      "n_decisive": 20,
+      "win_rate": 0.3,
+      "win_rate_wilson_ci": [
+        0.14547724486760433,
+        0.5189728183535234
+      ],
+      "bt_predicted": 0.34182210477351055,
+      "residual": -0.04182210477351056
+    },
+    "random__vs__s1_tev1_4b": {
+      "wins": 7,
+      "losses": 13,
+      "n_decisive": 20,
+      "win_rate": 0.35,
+      "win_rate_wilson_ci": [
+        0.18119182410108206,
+        0.5671457233147637
+      ],
+      "bt_predicted": 0.44839847313858555,
+      "residual": -0.09839847313858557
+    },
+    "random__vs__threshold": {
+      "wins": 5,
+      "losses": 15,
+      "n_decisive": 20,
+      "win_rate": 0.25,
+      "win_rate_wilson_ci": [
+        0.11186170140766569,
+        0.46870087761874396
+      ],
+      "bt_predicted": 0.17795825294414733,
+      "residual": 0.07204174705585267
+    },
+    "s1_laya__vs__random": {
+      "wins": 13,
+      "losses": 7,
+      "n_decisive": 20,
+      "win_rate": 0.65,
+      "win_rate_wilson_ci": [
+        0.43285427668523635,
+        0.8188081758989179
+      ],
+      "bt_predicted": 0.682464545109594,
+      "residual": -0.032464545109593956
+    },
+    "s1_laya__vs__threshold": {
+      "wins": 7,
+      "losses": 13,
+      "n_decisive": 20,
+      "win_rate": 0.35,
+      "win_rate_wilson_ci": [
+        0.18119182410108206,
+        0.5671457233147637
+      ],
+      "bt_predicted": 0.31753545489904456,
+      "residual": 0.03246454510095542
+    },
+    "s1_tev1_0.8b__vs__random": {
+      "wins": 14,
+      "losses": 6,
+      "n_decisive": 20,
+      "win_rate": 0.7,
+      "win_rate_wilson_ci": [
+        0.4810271816464766,
+        0.8545227551323956
+      ],
+      "bt_predicted": 0.6581778952264894,
+      "residual": 0.04182210477351056
+    },
+    "s1_tev1_0.8b__vs__threshold": {
+      "wins": 5,
+      "losses": 15,
+      "n_decisive": 20,
+      "win_rate": 0.25,
+      "win_rate_wilson_ci": [
+        0.11186170140766569,
+        0.46870087761874396
+      ],
+      "bt_predicted": 0.294203057169885,
+      "residual": -0.044203057169884985
+    },
+    "s1_tev1_4b__vs__random": {
+      "wins": 13,
+      "losses": 7,
+      "n_decisive": 20,
+      "win_rate": 0.65,
+      "win_rate_wilson_ci": [
+        0.43285427668523635,
+        0.8188081758989179
+      ],
+      "bt_predicted": 0.5516015268614145,
+      "residual": 0.09839847313858552
+    },
+    "s1_tev1_4b__vs__threshold": {
+      "wins": 2,
+      "losses": 18,
+      "n_decisive": 20,
+      "win_rate": 0.1,
+      "win_rate_wilson_ci": [
+        0.02786648121376822,
+        0.3010336452284872
+      ],
+      "bt_predicted": 0.21030323506055446,
+      "residual": -0.11030323506055445
+    },
+    "threshold__vs__random": {
+      "wins": 15,
+      "losses": 5,
+      "n_decisive": 20,
+      "win_rate": 0.75,
+      "win_rate_wilson_ci": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "bt_predicted": 0.8220417470558528,
+      "residual": -0.07204174705585276
+    },
+    "threshold__vs__s1_laya": {
+      "wins": 13,
+      "losses": 7,
+      "n_decisive": 20,
+      "win_rate": 0.65,
+      "win_rate_wilson_ci": [
+        0.43285427668523635,
+        0.8188081758989179
+      ],
+      "bt_predicted": 0.6824645451009554,
+      "residual": -0.03246454510095542
+    },
+    "threshold__vs__s1_tev1_0.8b": {
+      "wins": 15,
+      "losses": 5,
+      "n_decisive": 20,
+      "win_rate": 0.75,
+      "win_rate_wilson_ci": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "bt_predicted": 0.7057969428301151,
+      "residual": 0.04420305716988493
+    },
+    "threshold__vs__s1_tev1_4b": {
+      "wins": 18,
+      "losses": 2,
+      "n_decisive": 20,
+      "win_rate": 0.9,
+      "win_rate_wilson_ci": [
+        0.6989663547715128,
+        0.9721335187862318
+      ],
+      "bt_predicted": 0.7896967649394456,
+      "residual": 0.1103032350605544
+    }
+  },
+  "ties": {
+    "random__vs__s1_laya": 0,
+    "random__vs__s1_tev1_0.8b": 0,
+    "random__vs__s1_tev1_4b": 0,
+    "random__vs__threshold": 0,
+    "s1_laya__vs__threshold": 0,
+    "s1_tev1_0.8b__vs__threshold": 0,
+    "s1_tev1_4b__vs__threshold": 0
+  },
+  "cycles": []
+}

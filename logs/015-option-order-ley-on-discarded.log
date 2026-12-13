@@ -1,0 +1,21 @@
+2026-12-13 14:29:20,012 INFO     option_order_015 — laya-8k: 10 hands, 10 decisions
+2026-12-13 14:29:20,644 INFO     option_order_015 — laya-8k: 20 hands, 20 decisions
+2026-12-13 14:29:21,271 INFO     option_order_015 — laya-8k: 30 hands, 30 decisions
+2026-12-13 14:29:21,905 INFO     option_order_015 — laya-8k: 40 hands, 40 decisions
+2026-12-13 14:29:22,532 INFO     option_order_015 — laya-8k: 50 hands, 50 decisions
+2026-12-13 14:29:23,159 INFO     option_order_015 — laya-8k: 60 hands, 60 decisions
+2026-12-13 14:29:23,790 INFO     option_order_015 — laya-8k: 70 hands, 70 decisions
+2026-12-13 14:29:24,418 INFO     option_order_015 — laya-8k: 80 hands, 80 decisions
+2026-12-13 14:29:25,044 INFO     option_order_015 — laya-8k: 90 hands, 90 decisions
+2026-12-13 14:29:25,669 INFO     option_order_015 — laya-8k: 100 hands, 100 decisions
+2026-12-13 14:29:26,293 INFO     option_order_015 — laya-8k: 110 hands, 110 decisions
+2026-12-13 14:29:26,920 INFO     option_order_015 — laya-8k: 120 hands, 120 decisions
+2026-12-13 14:29:27,553 INFO     option_order_015 — laya-8k: 130 hands, 130 decisions
+2026-12-13 14:29:28,187 INFO     option_order_015 — laya-8k: 140 hands, 140 decisions
+2026-12-13 14:29:28,819 INFO     option_order_015 — laya-8k: 150 hands, 150 decisions
+2026-12-13 14:29:29,447 INFO     option_order_015 — laya-8k: 160 hands, 160 decisions
+2026-12-13 14:29:30,079 INFO     option_order_015 — laya-8k: 170 hands, 170 decisions
+2026-12-13 14:29:30,712 INFO     option_order_015 — laya-8k: 180 hands, 180 decisions
+2026-12-13 14:29:31,347 INFO     option_order_015 — laya-8k: 190 hands, 190 decisions
+2026-12-13 14:29:31,983 INFO     option_order_015 — laya-8k: 200 hands, 200 decisions
+2026-12-13 14:29:36,107 INFO     option_order_015 — laya-8k: {"decisions": 200, "flip_rate": 0.0, "first_listed_rate_fwd": 0.0, "first_listed_rate_rev": 0.0, "last_listed_rate_fwd": 0.0, "uniform_first_rate": 0.125, "mean_options": 8.0, "by_phase": {"a ley de juego: impose one, or answer it": {"n": 200, "flips": 0}}}

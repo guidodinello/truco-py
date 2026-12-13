@@ -1,0 +1,18 @@
+{
+  "ollama_version": "0.40.18",
+  "render_sha256": "5e737ee7a4c3c657efc7a383fd362f56919940c74909bfaf18fbad1eb8a38573",
+  "models": {
+    "s1_laya": {
+      "tag": "laya-8k",
+      "digest": "4465edff104ce87e9fcad5c2a0034f735c08f9e41ed64412e4c5ff462251024d"
+    },
+    "s1_tev1_0.8b": {
+      "tag": "tev1:0.8b",
+      "digest": "abc31fdb0bf52506cc47091145ac19c4cfb509b73a6841789324f9e32200c099"
+    },
+    "s1_tev1_4b": {
+      "tag": "tev1:4b",
+      "digest": "7954dce22bc6c29c3b119656207681d12cb34434fed7caa086bfbc919bef0740"
+    }
+  }
+}
