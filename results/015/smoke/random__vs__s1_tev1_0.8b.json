@@ -1,0 +1,75 @@
+{
+  "git_commit": "ba4f22b4ba1bee870ab35d5850b083e64c2885e3",
+  "generated_at": "2026-11-29T03:35:32.501676+00:00",
+  "experiment": "benchmark",
+  "num_seats": 2,
+  "n_games": 20,
+  "engine_seed_base": 486651196,
+  "driver_seed_base": 772144888,
+  "by_role": {
+    "random": {
+      "n_seat_occupancies": 20,
+      "wins": 6,
+      "win_rate": 0.3,
+      "win_rate_wilson_ci": [
+        0.14547724486760433,
+        0.5189728183535234
+      ],
+      "seat_occupancy_counts": {
+        "0": 10,
+        "1": 10
+      }
+    },
+    "s1_tev1_0.8b": {
+      "n_seat_occupancies": 20,
+      "wins": 14,
+      "win_rate": 0.7,
+      "win_rate_wilson_ci": [
+        0.4810271816464766,
+        0.8545227551323956
+      ],
+      "seat_occupancy_counts": {
+        "0": 10,
+        "1": 10
+      }
+    }
+  },
+  "by_seat": {
+    "0": {
+      "n_games": 20,
+      "wins": 12,
+      "win_rate": 0.6,
+      "win_rate_wilson_ci": [
+        0.3865815007622532,
+        0.7811934676271829
+      ],
+      "expected_under_null": 0.5
+    },
+    "1": {
+      "n_games": 20,
+      "wins": 8,
+      "win_rate": 0.4,
+      "win_rate_wilson_ci": [
+        0.2188065323728171,
+        0.6134184992377468
+      ],
+      "expected_under_null": 0.5
+    }
+  },
+  "comparisons": {
+    "random_vs_s1_tev1_0.8b": {
+      "z": -2.529822128134703,
+      "p_value": 0.011412036386001745
+    }
+  },
+  "league_config": {
+    "a": "random",
+    "b": "s1_tev1_0.8b",
+    "num_seats": 2,
+    "n_games": 20,
+    "seed": 20261005,
+    "engine_seed_base": 486651196,
+    "driver_seed_base": 772144888
+  },
+  "config_hash": "dc82833403aa"
+}

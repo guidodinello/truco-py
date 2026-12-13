@@ -1,0 +1,2547 @@
+{
+  "model": "tev1:0.8b",
+  "seed": 20261213,
+  "provenance": {
+    "ollama_version": "0.40.22",
+    "render_sha256": "585f3b780269394ec58819fa75d6125c2084e2c27c5d3c93e5ca0fb56371e8b8",
+    "models": {
+      "tev1:0.8b": {
+        "tag": "tev1:0.8b",
+        "digest": "abc31fdb0bf52506cc47091145ac19c4cfb509b73a6841789324f9e32200c099"
+      }
+    }
+  },
+  "summary": {
+    "decisions": 204,
+    "flip_rate": 0.3235294117647059,
+    "first_listed_rate_fwd": 0.0,
+    "first_listed_rate_rev": 0.20098039215686275,
+    "last_listed_rate_fwd": 0.20588235294117646,
+    "uniform_first_rate": 0.20845747389865038,
+    "mean_options": 5.294117647058823,
+    "by_phase": {
+      "your turn in a trick: play a card, make a call, or leave": {
+        "n": 168,
+        "flips": 58
+      },
+      "a truco call is waiting for an answer": {
+        "n": 28,
+        "flips": 0
+      },
+      "flor contest: decide whether to envite": {
+        "n": 8,
+        "flips": 8
+      }
+    }
+  },
+  "records": [
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_5_bastos",
+        "play_2_copas"
+      ],
+      "fwd": "truco",
+      "rev": "play_5_bastos"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "vale_cuatro"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "vale_cuatro",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_5_bastos",
+        "play_2_copas"
+      ],
+      "fwd": "play_5_bastos",
+      "rev": "play_5_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "vale_cuatro",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_12_bastos",
+        "play_7_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "vale_cuatro",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_4_copas",
+        "play_7_copas"
+      ],
+      "fwd": "play_7_copas",
+      "rev": "play_7_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "vale_cuatro",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_4_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "vale_cuatro",
+        "mazo",
+        "play_5_espadas",
+        "play_2_copas"
+      ],
+      "fwd": "play_2_copas",
+      "rev": "play_2_copas"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "flor_pass",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "envido",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_10_espadas",
+        "play_3_bastos"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_bastos",
+        "play_4_copas",
+        "play_10_copas"
+      ],
+      "fwd": "play_2_bastos",
+      "rev": "play_2_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_bastos",
+        "play_5_oros",
+        "play_10_oros"
+      ],
+      "fwd": "play_5_bastos",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_copas",
+        "play_10_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_oros",
+        "play_10_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_10_espadas",
+        "play_3_bastos"
+      ],
+      "fwd": "play_3_bastos",
+      "rev": "play_3_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_1_bastos",
+        "play_5_copas"
+      ],
+      "fwd": "play_1_bastos",
+      "rev": "play_1_bastos"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_1_copas",
+        "play_1_oros"
+      ],
+      "fwd": "play_1_espadas",
+      "rev": "play_1_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_3_bastos",
+        "play_12_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_copas",
+        "play_1_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_7_espadas",
+        "play_5_copas"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_5_copas"
+      ],
+      "fwd": "play_5_copas",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_10_bastos",
+        "play_5_copas"
+      ],
+      "fwd": "paso",
+      "rev": "play_5_copas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_7_espadas",
+        "play_6_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_3_espadas",
+        "play_10_espadas",
+        "play_6_copas"
+      ],
+      "fwd": "play_3_espadas",
+      "rev": "play_3_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_10_espadas",
+        "play_6_copas"
+      ],
+      "fwd": "play_10_espadas",
+      "rev": "play_6_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_12_espadas",
+        "play_12_bastos",
+        "play_12_copas"
+      ],
+      "fwd": "paso",
+      "rev": "play_12_copas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_copas",
+        "play_1_oros",
+        "play_12_oros"
+      ],
+      "fwd": "play_12_oros",
+      "rev": "play_12_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_5_espadas",
+        "play_1_copas"
+      ],
+      "fwd": "paso",
+      "rev": "play_1_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_4_copas",
+        "play_1_oros"
+      ],
+      "fwd": "play_1_oros",
+      "rev": "play_1_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_2_espadas",
+        "play_4_copas",
+        "play_6_copas"
+      ],
+      "fwd": "paso",
+      "rev": "play_6_copas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_3_oros",
+        "play_5_oros"
+      ],
+      "fwd": "play_3_oros",
+      "rev": "play_3_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_1_copas",
+        "play_7_copas"
+      ],
+      "fwd": "play_1_copas",
+      "rev": "play_1_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_5_oros"
+      ],
+      "fwd": "play_2_copas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_7_copas"
+      ],
+      "fwd": "play_10_espadas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_3_espadas",
+        "play_11_bastos",
+        "play_1_oros"
+      ],
+      "fwd": "play_3_espadas",
+      "rev": "play_3_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_5_copas",
+        "play_11_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_1_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_7_copas",
+        "play_6_oros"
+      ],
+      "fwd": "play_2_copas",
+      "rev": "play_2_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_7_copas",
+        "play_6_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_11_bastos",
+        "play_1_oros"
+      ],
+      "fwd": "play_1_oros",
+      "rev": "play_1_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_2_bastos",
+        "play_10_copas"
+      ],
+      "fwd": "dos_real_envido",
+      "rev": "play_10_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_2_bastos",
+        "play_10_copas"
+      ],
+      "fwd": "play_10_copas",
+      "rev": "play_10_copas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_espadas",
+        "play_2_oros",
+        "play_10_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_espadas",
+        "play_4_espadas",
+        "play_7_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_5_espadas",
+        "play_2_bastos"
+      ],
+      "fwd": "play_2_bastos",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_10_bastos",
+        "play_7_copas"
+      ],
+      "fwd": "falta_envido",
+      "rev": "play_10_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_bastos",
+        "play_7_copas",
+        "play_11_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_11_oros"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_11_espadas",
+        "play_4_copas"
+      ],
+      "fwd": "play_5_espadas",
+      "rev": "play_11_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_bastos",
+        "play_6_copas",
+        "play_3_oros"
+      ],
+      "fwd": "play_3_oros",
+      "rev": "play_3_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_espadas",
+        "play_4_copas"
+      ],
+      "fwd": "play_11_espadas",
+      "rev": "play_11_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_bastos",
+        "play_6_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_11_espadas",
+        "play_4_bastos",
+        "play_10_copas"
+      ],
+      "fwd": "falta_envido",
+      "rev": "play_4_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_5_bastos",
+        "play_12_bastos"
+      ],
+      "fwd": "falta_envido",
+      "rev": "play_12_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_5_bastos",
+        "play_12_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "play_12_bastos"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_espadas",
+        "play_11_copas",
+        "play_5_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_5_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_6_espadas",
+        "play_7_copas",
+        "play_3_oros"
+      ],
+      "fwd": "play_3_oros",
+      "rev": "play_3_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_6_espadas",
+        "play_7_copas"
+      ],
+      "fwd": "play_7_copas",
+      "rev": "play_7_copas"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "flor_pass",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "envido",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_2_espadas",
+        "play_1_oros",
+        "play_2_oros"
+      ],
+      "fwd": "play_2_espadas",
+      "rev": "play_2_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_6_bastos",
+        "play_7_copas"
+      ],
+      "fwd": "play_5_espadas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_10_bastos",
+        "play_4_copas"
+      ],
+      "fwd": "play_4_espadas",
+      "rev": "play_4_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_oros",
+        "play_2_oros"
+      ],
+      "fwd": "play_2_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_7_copas"
+      ],
+      "fwd": "play_7_copas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_bastos",
+        "play_4_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_10_bastos",
+        "play_1_oros"
+      ],
+      "fwd": "play_10_bastos",
+      "rev": "play_10_bastos"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_12_espadas",
+        "play_6_oros",
+        "play_12_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_12_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_copas",
+        "play_7_copas",
+        "play_11_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_6_bastos",
+        "play_1_oros"
+      ],
+      "fwd": "play_6_bastos",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_6_copas",
+        "play_1_oros"
+      ],
+      "fwd": "play_1_oros",
+      "rev": "play_1_oros"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_11_bastos",
+        "play_3_copas"
+      ],
+      "fwd": "play_11_bastos",
+      "rev": "play_3_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_oros",
+        "play_3_oros",
+        "play_7_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_6_copas"
+      ],
+      "fwd": "play_6_espadas",
+      "rev": "play_6_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_3_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "flor_pass",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "envido",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_1_bastos",
+        "play_7_bastos",
+        "play_11_bastos"
+      ],
+      "fwd": "play_11_bastos",
+      "rev": "play_11_bastos"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_10_bastos",
+        "play_6_copas"
+      ],
+      "fwd": "play_10_bastos",
+      "rev": "play_10_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_espadas",
+        "play_4_espadas",
+        "play_12_espadas"
+      ],
+      "fwd": "play_3_espadas",
+      "rev": "play_3_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_bastos",
+        "play_6_copas"
+      ],
+      "fwd": "play_6_bastos",
+      "rev": "play_6_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_12_espadas"
+      ],
+      "fwd": "play_12_espadas",
+      "rev": "play_12_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_bastos",
+        "play_7_bastos"
+      ],
+      "fwd": "play_1_bastos",
+      "rev": "play_1_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_7_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_4_espadas"
+      ],
+      "fwd": "play_4_espadas",
+      "rev": "mazo"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "flor_pass",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "envido",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_4_copas",
+        "play_6_copas"
+      ],
+      "fwd": "play_4_espadas",
+      "rev": "play_4_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_7_copas",
+        "play_12_copas"
+      ],
+      "fwd": "play_12_copas",
+      "rev": "play_12_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_copas",
+        "play_5_oros",
+        "play_7_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_copas",
+        "play_6_copas"
+      ],
+      "fwd": "play_6_copas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_7_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_4_copas"
+      ],
+      "fwd": "play_4_copas",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_11_bastos",
+        "play_2_copas"
+      ],
+      "fwd": "falta_envido",
+      "rev": "play_5_espadas"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "flor_pass",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "envido",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_3_oros",
+        "play_4_oros",
+        "play_11_oros"
+      ],
+      "fwd": "play_3_oros",
+      "rev": "play_3_oros"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_12_espadas",
+        "play_1_copas"
+      ],
+      "fwd": "play_12_espadas",
+      "rev": "play_12_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_espadas",
+        "play_4_bastos",
+        "play_7_oros"
+      ],
+      "fwd": "play_3_espadas",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_oros",
+        "play_11_oros"
+      ],
+      "fwd": "play_11_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_espadas",
+        "play_1_copas"
+      ],
+      "fwd": "play_1_copas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_bastos",
+        "play_7_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_espadas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_4_oros"
+      ],
+      "fwd": "play_4_oros",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_2_espadas",
+        "play_10_espadas",
+        "play_4_bastos"
+      ],
+      "fwd": "play_2_espadas",
+      "rev": "play_10_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_11_bastos",
+        "play_5_oros"
+      ],
+      "fwd": "play_5_espadas",
+      "rev": "play_5_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_2_bastos",
+        "play_7_copas"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_4_bastos"
+      ],
+      "fwd": "play_10_espadas",
+      "rev": "play_10_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_bastos",
+        "play_5_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_bastos",
+        "play_7_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_1_copas",
+        "play_7_oros",
+        "play_11_oros"
+      ],
+      "fwd": "play_7_oros",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_bastos",
+        "play_7_bastos",
+        "play_4_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_4_copas",
+        "play_2_oros"
+      ],
+      "fwd": "play_4_copas",
+      "rev": "play_4_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_copas",
+        "play_11_oros"
+      ],
+      "fwd": "play_1_copas",
+      "rev": "play_1_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_2_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_12_espadas",
+        "play_4_bastos",
+        "play_4_copas"
+      ],
+      "fwd": "play_12_espadas",
+      "rev": "play_12_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_copas",
+        "play_4_oros",
+        "play_5_oros"
+      ],
+      "fwd": "play_10_copas",
+      "rev": "play_10_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_copas",
+        "play_5_copas",
+        "play_7_oros"
+      ],
+      "fwd": "play_7_oros",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_oros",
+        "play_5_oros"
+      ],
+      "fwd": "play_5_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_copas",
+        "play_5_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_bastos",
+        "play_4_copas"
+      ],
+      "fwd": "play_4_copas",
+      "rev": "paso"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "flor_pass",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "envido",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_1_espadas",
+        "play_2_espadas",
+        "play_6_bastos"
+      ],
+      "fwd": "play_1_espadas",
+      "rev": "play_1_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_1_oros",
+        "play_4_oros"
+      ],
+      "fwd": "play_4_oros",
+      "rev": "play_4_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_12_bastos",
+        "play_6_oros",
+        "play_7_oros"
+      ],
+      "fwd": "play_12_bastos",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_oros",
+        "play_7_oros"
+      ],
+      "fwd": "play_7_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_espadas",
+        "play_6_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_1_oros"
+      ],
+      "fwd": "play_1_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_6_oros"
+      ],
+      "fwd": "mazo",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_11_espadas",
+        "play_5_copas"
+      ],
+      "fwd": "falta_envido",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_11_espadas",
+        "play_5_copas"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_bastos",
+        "play_7_copas",
+        "play_5_oros"
+      ],
+      "fwd": "play_5_oros",
+      "rev": "play_5_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_6_bastos",
+        "play_2_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_2_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_bastos",
+        "play_7_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_11_espadas",
+        "play_5_copas"
+      ],
+      "fwd": "play_11_espadas",
+      "rev": "play_11_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_5_copas"
+      ],
+      "fwd": "mazo",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_7_espadas",
+        "play_5_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_11_espadas",
+        "play_3_copas",
+        "play_12_oros"
+      ],
+      "fwd": "play_3_copas",
+      "rev": "play_3_copas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_12_espadas",
+        "play_2_bastos",
+        "play_2_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_2_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_11_espadas",
+        "play_12_oros"
+      ],
+      "fwd": "play_12_oros",
+      "rev": "play_12_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_7_oros",
+        "play_10_oros"
+      ],
+      "fwd": "play_10_oros",
+      "rev": "play_10_oros"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_espadas",
+        "play_5_espadas",
+        "play_10_espadas"
+      ],
+      "fwd": "play_3_espadas",
+      "rev": "play_3_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_7_espadas",
+        "play_6_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_copas",
+        "play_7_oros"
+      ],
+      "fwd": "play_7_oros",
+      "rev": "play_7_oros"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_10_espadas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_4_bastos",
+        "play_2_copas",
+        "play_11_oros"
+      ],
+      "fwd": "play_2_copas",
+      "rev": "play_2_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_6_oros",
+        "play_7_oros"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_bastos",
+        "play_4_copas",
+        "play_6_copas"
+      ],
+      "fwd": "paso",
+      "rev": "play_1_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_bastos",
+        "play_11_oros"
+      ],
+      "fwd": "play_11_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_oros",
+        "play_7_oros"
+      ],
+      "fwd": "play_7_oros",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_6_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_4_bastos"
+      ],
+      "fwd": "play_4_bastos",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_1_bastos",
+        "play_5_bastos",
+        "play_12_oros"
+      ],
+      "fwd": "falta_envido",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_1_bastos",
+        "play_5_bastos",
+        "play_12_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_1_copas",
+        "play_3_copas"
+      ],
+      "fwd": "play_3_copas",
+      "rev": "play_3_copas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_11_bastos",
+        "play_11_copas"
+      ],
+      "fwd": "play_11_copas",
+      "rev": "play_11_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_5_espadas",
+        "play_1_copas"
+      ],
+      "fwd": "play_1_copas",
+      "rev": "play_1_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_11_bastos"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_bastos"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_5_espadas"
+      ],
+      "fwd": "mazo",
+      "rev": "mazo"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_10_espadas",
+        "play_1_oros"
+      ],
+      "fwd": "falta_envido",
+      "rev": "play_10_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_10_espadas",
+        "play_1_oros"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_10_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_bastos",
+        "play_1_copas",
+        "play_12_copas"
+      ],
+      "fwd": "play_1_copas",
+      "rev": "play_1_copas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_copas",
+        "play_6_copas",
+        "play_11_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_bastos",
+        "play_12_copas"
+      ],
+      "fwd": "play_12_copas",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_1_oros"
+      ],
+      "fwd": "play_10_espadas",
+      "rev": "play_10_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_1_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_4_bastos"
+      ],
+      "fwd": "mazo",
+      "rev": "mazo"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "fold",
+        "quiero",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "quiero",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_7_espadas",
+        "play_11_bastos",
+        "play_3_copas"
+      ],
+      "fwd": "play_7_espadas",
+      "rev": "play_7_espadas"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_4_espadas",
+        "play_11_copas",
+        "play_11_oros"
+      ],
+      "fwd": "play_4_espadas",
+      "rev": "play_4_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_espadas",
+        "play_2_oros",
+        "play_3_oros"
+      ],
+      "fwd": "play_11_espadas",
+      "rev": "play_11_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_11_copas",
+        "play_11_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_2_oros",
+        "play_3_oros"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_11_bastos",
+        "play_3_copas"
+      ],
+      "fwd": "play_3_copas",
+      "rev": "play_3_copas"
+    },
+    {
+      "phase": "flor contest: decide whether to envite",
+      "options": [
+        "fold",
+        "quiero",
+        "envido",
+        "real_envido",
+        "dos_real_envido",
+        "tres_real_envido",
+        "falta_envido",
+        "contra_flor_al_resto"
+      ],
+      "fwd": "quiero",
+      "rev": "falta_envido"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "truco",
+        "paso",
+        "mazo",
+        "play_1_bastos",
+        "play_12_copas",
+        "play_10_oros"
+      ],
+      "fwd": "play_1_bastos",
+      "rev": "play_1_bastos"
+    },
+    {
+      "phase": "a truco call is waiting for an answer",
+      "options": [
+        "fold",
+        "quiero",
+        "retruco"
+      ],
+      "fwd": "quiero",
+      "rev": "quiero"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_10_espadas",
+        "play_3_copas",
+        "play_7_copas"
+      ],
+      "fwd": "play_10_espadas",
+      "rev": "play_10_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_12_espadas",
+        "play_3_bastos",
+        "play_12_oros"
+      ],
+      "fwd": "play_12_espadas",
+      "rev": "play_12_espadas"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_copas",
+        "play_7_copas"
+      ],
+      "fwd": "paso",
+      "rev": "paso"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "paso",
+        "mazo",
+        "play_3_bastos",
+        "play_12_oros"
+      ],
+      "fwd": "paso",
+      "rev": "play_3_bastos"
+    },
+    {
+      "phase": "your turn in a trick: play a card, make a call, or leave",
+      "options": [
+        "retruco",
+        "mazo",
+        "play_12_copas",
+        "play_10_oros"
+      ],
+      "fwd": "play_12_copas",
+      "rev": "play_12_copas"
+    }
+  ]
+}

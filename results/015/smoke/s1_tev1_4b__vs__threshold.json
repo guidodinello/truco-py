@@ -1,0 +1,75 @@
+{
+  "git_commit": "ba4f22b4ba1bee870ab35d5850b083e64c2885e3",
+  "generated_at": "2026-11-29T04:15:27.068721+00:00",
+  "experiment": "benchmark",
+  "num_seats": 2,
+  "n_games": 20,
+  "engine_seed_base": 1736071175,
+  "driver_seed_base": 38090011,
+  "by_role": {
+    "threshold": {
+      "n_seat_occupancies": 20,
+      "wins": 18,
+      "win_rate": 0.9,
+      "win_rate_wilson_ci": [
+        0.6989663547715128,
+        0.9721335187862318
+      ],
+      "seat_occupancy_counts": {
+        "0": 10,
+        "1": 10
+      }
+    },
+    "s1_tev1_4b": {
+      "n_seat_occupancies": 20,
+      "wins": 2,
+      "win_rate": 0.1,
+      "win_rate_wilson_ci": [
+        0.02786648121376822,
+        0.3010336452284872
+      ],
+      "seat_occupancy_counts": {
+        "0": 10,
+        "1": 10
+      }
+    }
+  },
+  "by_seat": {
+    "0": {
+      "n_games": 20,
+      "wins": 10,
+      "win_rate": 0.5,
+      "win_rate_wilson_ci": [
+        0.2992980081982124,
+        0.7007019918017877
+      ],
+      "expected_under_null": 0.5
+    },
+    "1": {
+      "n_games": 20,
+      "wins": 10,
+      "win_rate": 0.5,
+      "win_rate_wilson_ci": [
+        0.2992980081982124,
+        0.7007019918017877
+      ],
+      "expected_under_null": 0.5
+    }
+  },
+  "comparisons": {
+    "threshold_vs_s1_tev1_4b": {
+      "z": 5.059644256269407,
+      "p_value": 4.200393974862493e-07
+    }
+  },
+  "league_config": {
+    "a": "s1_tev1_4b",
+    "b": "threshold",
+    "num_seats": 2,
+    "n_games": 20,
+    "seed": 20261005,
+    "engine_seed_base": 1736071175,
+    "driver_seed_base": 38090011
+  },
+  "config_hash": "429ee8732dca"
+}

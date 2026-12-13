@@ -1,0 +1,3031 @@
+{
+  "model": "laya-8k",
+  "seed": 20261213,
+  "provenance": {
+    "ollama_version": "0.40.22",
+    "render_sha256": "585f3b780269394ec58819fa75d6125c2084e2c27c5d3c93e5ca0fb56371e8b8",
+    "models": {
+      "laya-8k": {
+        "tag": "laya-8k",
+        "digest": "4465edff104ce87e9fcad5c2a0034f735c08f9e41ed64412e4c5ff462251024d"
+      }
+    }
+  },
+  "summary": {
+    "decisions": 200,
+    "flip_rate": 0.0,
+    "first_listed_rate_fwd": 0.0,
+    "first_listed_rate_rev": 0.0,
+    "last_listed_rate_fwd": 0.0,
+    "uniform_first_rate": 0.125,
+    "mean_options": 8.0,
+    "by_phase": {
+      "a ley de juego: impose one, or answer it": {
+        "n": 200,
+        "flips": 0
+      }
+    }
+  },
+  "records": [
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    },
+    {
+      "phase": "a ley de juego: impose one, or answer it",
+      "options": [
+        "ley_pass",
+        "ley_todo",
+        "ley_falta",
+        "ley_resto",
+        "ley_falta_resto",
+        "ley_falta_truco",
+        "ley_truco",
+        "ley_resto_truco"
+      ],
+      "fwd": "ley_todo",
+      "rev": "ley_todo"
+    }
+  ]
+}
