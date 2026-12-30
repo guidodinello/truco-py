@@ -31,7 +31,7 @@ def test_play_places_the_already_rotated_lineup_without_rotating_again(
 ) -> None:
     seen: list[tuple[type, type]] = []
 
-    def fake_run_match(match, agents, seed=None):  # noqa: ANN001
+    def fake_run_match(match, agents, seed=None):
         # Team A = players 0/2/4, Team B = players 1/3/5
         assert {type(a) for a in agents[0::2]} == {type(agents[0])}
         assert {type(a) for a in agents[1::2]} == {type(agents[1])}

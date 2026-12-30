@@ -432,7 +432,7 @@ For whole-script profiling use `uv run python -m cProfile -s cumtime script.py`.
 ## Linting
 
 ruff is the single linter and formatter. The active rule sets are `E, F, I, UP, B, SIM`,
-plus the single rule `TID251` (see `pyproject.toml`). Run before every commit:
+plus the single rules `TID251`, `RUF100` and `BLE001` (see `pyproject.toml`). Run before every commit:
 
 ```bash
 uv run ruff check --fix .

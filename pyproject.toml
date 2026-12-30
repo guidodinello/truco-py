@@ -48,7 +48,7 @@ line-length = 100
 exclude = ["*.ipynb"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM", "TID251"]
+select = ["E", "F", "I", "UP", "B", "SIM", "TID251", "RUF100", "BLE001"]
 ignore = ["SIM108"]  # ternary not always clearer
 
 [tool.ruff.lint.flake8-tidy-imports.banned-api]
