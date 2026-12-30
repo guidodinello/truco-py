@@ -24,7 +24,7 @@ from engine.game_state import GameState, team_of
 class RewardShaper:
     """Base class for reward functions."""
 
-    def compute(self, state: GameState, player_idx: int, done: bool) -> float:  # noqa: ARG002
+    def compute(self, state: GameState, player_idx: int, done: bool) -> float:
         raise NotImplementedError
 
     def on_episode_start(self, _state: GameState, _v_mc: float) -> None:
@@ -130,7 +130,7 @@ class MCPotentialReward(RewardShaper):
         self._sparse = SparseReward()
         self._phi_s0 = 0.0  # 2*v_mc - 1, set each episode
 
-    def on_episode_start(self, _state: GameState, v_mc: float) -> None:  # noqa: ARG002
+    def on_episode_start(self, _state: GameState, v_mc: float) -> None:
         self._phi_s0 = 2.0 * v_mc - 1.0
 
     def compute(self, state: GameState, player_idx: int, done: bool) -> float:
