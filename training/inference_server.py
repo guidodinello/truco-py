@@ -19,8 +19,6 @@ Bandwidth estimate:
   ~1.2 MB/s on the pipe — well within OS pipe throughput.
 """
 
-from __future__ import annotations
-
 import threading
 from collections import defaultdict
 from contextlib import suppress
@@ -156,7 +154,7 @@ class InferenceServer:
                     try:
                         path, obs, mask = conn.recv()
                         batch.append((conn, path, obs, mask))
-                    except (EOFError, OSError):
+                    except EOFError, OSError:
                         pass  # subprocess exited — skip
 
                 self._process_batch(batch)

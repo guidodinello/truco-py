@@ -215,7 +215,7 @@ class CheckpointCallback:
     def __init__(
         self,
         save_freq: int,
-        spm: "SelfPlayManager | None",
+        spm: SelfPlayManager | None,
         label: str = "truco",
         inference_server=None,
     ):

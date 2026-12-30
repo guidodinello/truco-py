@@ -10,7 +10,7 @@ name = "truco-py"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
     "gamekit[rl]",
     "gymnasium>=1.2.3",
@@ -43,13 +43,16 @@ dev = [
 cu128 = ["torch>=2.3,<2.12"]
 
 [tool.ruff]
-target-version = "py313"
+target-version = "py314"
 line-length = 100
 exclude = ["*.ipynb"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+select = ["E", "F", "I", "UP", "B", "SIM", "TID251"]
 ignore = ["SIM108"]  # ternary not always clearer
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"__future__.annotations".msg = "Python 3.14 already evaluates annotations lazily (PEP 649)."
 
 [tool.ruff.lint.per-file-ignores]
 "scripts/pretrain_bc.py" = ["E501"]  # CLI usage examples in docstring can't be line-wrapped
@@ -58,7 +61,7 @@ ignore = ["SIM108"]  # ternary not always clearer
 known-first-party = ["engine", "agents", "training", "experimentos"]
 
 [tool.mypy]
-python_version = "3.13"
+python_version = "3.14"
 strict = false
 ignore_missing_imports = true
 explicit_package_bases = true

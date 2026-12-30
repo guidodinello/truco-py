@@ -120,14 +120,14 @@ class TrucoEnv(SingleAgentEnv[GameState, Action]):
         self,
         opponent_agents: list[TrucoAgent] | None = None,
         selfplay_dir: str | None = None,
-        reward_shaper: "RewardShaper | None" = None,
+        reward_shaper: RewardShaper | None = None,
         seed: int | None = None,
         target_score: int = 40,
         randomize_seat: bool = True,
         threshold_mix: float = 0.2,
         mc_rollouts: int = 0,
         inference_handle: Any = None,
-        opponent_pool: "OpponentPool[GameState, Action] | None" = None,
+        opponent_pool: OpponentPool[GameState, Action] | None = None,
         context_bank: ContextBank | None = None,
     ):
         self._reward_shaper = reward_shaper or SparseReward()

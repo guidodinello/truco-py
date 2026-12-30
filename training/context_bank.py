@@ -37,7 +37,7 @@ class ContextBank:
         np.savez(path, scores=self.scores, mano=self.mano)
 
     @classmethod
-    def load(cls, path: Path) -> "ContextBank":
+    def load(cls, path: Path) -> ContextBank:
         with np.load(path) as f:
             return cls(scores=f["scores"], mano=f["mano"])
 

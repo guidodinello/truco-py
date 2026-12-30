@@ -7,8 +7,6 @@ re-exported below (a subscripted generic Protocol raises ``TypeError`` from
 ``isinstance``), which is what ``tests/test_agents.py`` already does.
 """
 
-from __future__ import annotations
-
 from gamekit import Agent as Agent
 
 from engine.actions import Action

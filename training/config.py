@@ -48,7 +48,7 @@ class OpponentMix:
         return (self.threshold, self.random, self.selfplay)
 
     @classmethod
-    def parse(cls, text: str) -> "OpponentMix":
+    def parse(cls, text: str) -> OpponentMix:
         """``"thr=0.4,rand=0.2,self=0.4"`` -> OpponentMix (all three keys required)."""
         keys = {"thr": "threshold", "rand": "random", "self": "selfplay"}
         parts = dict(item.split("=") for item in text.split(","))
@@ -145,7 +145,7 @@ class TrainConfig:
         return d
 
     @classmethod
-    def from_json(cls, d: dict[str, Any]) -> "TrainConfig":
+    def from_json(cls, d: dict[str, Any]) -> TrainConfig:
         d = dict(d)
         d["opponent_mix"] = OpponentMix.parse(d["opponent_mix"])
         for k in ("init_checkpoint", "context_bank"):

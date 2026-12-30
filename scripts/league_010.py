@@ -28,6 +28,7 @@ from collections.abc import Sequence
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import nullcontext
 from dataclasses import dataclass
+from multiprocessing import get_context
 from pathlib import Path
 from typing import Any
 
@@ -269,7 +270,10 @@ def run(cfg: LeagueConfig) -> None:
         cfg.seed,
         cfg.workers,
     )
-    with ProcessPoolExecutor(cfg.workers, initializer=_worker_init) as pool:
+    # fork, not Linux's forkserver default, so workers share the parent's imported torch in memory.
+    with ProcessPoolExecutor(
+        cfg.workers, mp_context=get_context("fork"), initializer=_worker_init
+    ) as pool:
         for done in pool.map(play_pairing, [(a, b, cfg) for a, b in todo]):
             logger.info("finished %s", done)
     logger.info("league %s: all pairings done", cfg.name)
