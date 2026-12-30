@@ -68,7 +68,7 @@ def git_commit() -> str:
             ["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True
         )
         return out.stdout.strip()
-    except (OSError, subprocess.CalledProcessError):
+    except OSError, subprocess.CalledProcessError:
         return "unknown"
 
 
@@ -76,7 +76,7 @@ def gamekit_commit() -> str:
     try:
         raw = metadata.distribution("gamekit").read_text("direct_url.json")
         return json.loads(raw)["vcs_info"]["commit_id"] if raw else "unknown"
-    except (metadata.PackageNotFoundError, KeyError, ValueError):
+    except metadata.PackageNotFoundError, KeyError, ValueError:
         return "unknown"
 
 

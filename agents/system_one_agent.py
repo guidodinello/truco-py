@@ -16,8 +16,6 @@ order, so the same state gives the same choice. ``RENDER_SHA256`` fingerprints t
 renderer and the instructions) for provenance.
 """
 
-from __future__ import annotations
-
 import fcntl
 import hashlib
 import json
