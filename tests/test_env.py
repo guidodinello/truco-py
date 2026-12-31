@@ -97,7 +97,7 @@ def test_full_episode_completes_and_terminal_observation_is_zero() -> None:
     while not (terminated or truncated) and steps < 5000:
         mask = env.action_masks()
         action = np.flatnonzero(mask)[0]
-        obs, reward, terminated, truncated, info = env.step(action)
+        obs, _, terminated, truncated, _ = env.step(action)
         steps += 1
 
     assert terminated
@@ -136,7 +136,7 @@ def test_opponent_agent_count_must_be_exactly_five() -> None:
 def test_selfplay_mode_falls_back_to_threshold_agent_with_no_checkpoints(tmp_path) -> None:
     env = TrucoEnv(selfplay_dir=str(tmp_path), seed=0)
 
-    obs, info = env.reset(seed=1)
+    obs, _ = env.reset(seed=1)
 
     assert obs.shape == (OBS_DIM,)
     # No checkpoints in tmp_path -- the whole episode must still run to
@@ -146,7 +146,7 @@ def test_selfplay_mode_falls_back_to_threshold_agent_with_no_checkpoints(tmp_pat
     while not (terminated or truncated) and steps < 5000:
         mask = env.action_masks()
         action = np.flatnonzero(mask)[0]
-        obs, reward, terminated, truncated, info = env.step(action)
+        obs, _, terminated, truncated, _ = env.step(action)
         steps += 1
     assert terminated
 

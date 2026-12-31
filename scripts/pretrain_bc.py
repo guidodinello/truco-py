@@ -29,9 +29,9 @@ from typing import Any
 
 import numpy as np
 import torch
-import torch.nn as nn
 from sb3_contrib import MaskablePPO
 from sb3_contrib.common.wrappers import ActionMasker
+from torch import nn
 
 from agents.rl_agent import check_action_space
 from agents.threshold_agent import ThresholdAgent
@@ -269,7 +269,7 @@ def build_fresh_model(seed: int) -> MaskablePPO:
         verbose=0,
         seed=seed,
         device="auto",
-        policy_kwargs=dict(net_arch=[256, 256]),
+        policy_kwargs={"net_arch": [256, 256]},
     )
 
 
@@ -340,8 +340,8 @@ def main() -> int:
     final = min(history, key=lambda r: r["val_loss"])
     passed = final["val_acc"] >= args.min_val_acc
     metrics = {
-        "games": int(len(np.unique(ds["game_ids"]))),
-        "samples": int(len(ds["actions"])),
+        "games": len(np.unique(ds["game_ids"])),
+        "samples": len(ds["actions"]),
         "val_every": VAL_EVERY,
         "kept_epoch": int(final["epoch"]),
         "val_acc": final["val_acc"],

@@ -18,21 +18,21 @@ N_ENVS, N_STEPS = 2, 512  # one rollout = 1024 env steps
 
 
 def _cfg(tmp_path: Path, init: Path, run_id: str = "t", **kw) -> TrainConfig:
-    base = dict(
-        run_id=run_id,
-        init_checkpoint=init,
-        total_steps=2048,
-        n_envs=N_ENVS,
-        checkpoint_every=1024,
-        snapshot_every=1024,
-        eval_every=2048,
-        eval_n=2,
-        device="cpu",
-        vec_env="dummy",
-        inference="local",
-        runs_root=tmp_path / "runs",
-        seed=1,
-    )
+    base = {
+        "run_id": run_id,
+        "init_checkpoint": init,
+        "total_steps": 2048,
+        "n_envs": N_ENVS,
+        "checkpoint_every": 1024,
+        "snapshot_every": 1024,
+        "eval_every": 2048,
+        "eval_n": 2,
+        "device": "cpu",
+        "vec_env": "dummy",
+        "inference": "local",
+        "runs_root": tmp_path / "runs",
+        "seed": 1,
+    }
     return TrainConfig(**{**base, **kw})
 
 

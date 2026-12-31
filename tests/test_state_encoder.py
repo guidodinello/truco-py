@@ -15,21 +15,21 @@ def game_state():
 
 
 def test_obs_shape(game_state):
-    game, state = game_state
+    _, state = game_state
     for player in range(6):
         obs = obs_to_vector(state, player)
         assert obs.shape == (OBS_DIM,), f"Wrong shape for player {player}: {obs.shape}"
 
 
 def test_obs_dtype(game_state):
-    game, state = game_state
+    _, state = game_state
     obs = obs_to_vector(state, 0)
     assert obs.dtype == np.float32
 
 
 def test_obs_bounds(game_state):
     """All values must lie in [0, 1]."""
-    game, state = game_state
+    _, state = game_state
     for player in range(6):
         obs = obs_to_vector(state, player)
         assert obs.min() >= 0.0, f"Negative value for player {player}: {obs.min()}"
@@ -38,7 +38,7 @@ def test_obs_bounds(game_state):
 
 def test_obs_own_cards_set(game_state):
     """Own card slots [0:40] must have exactly 3 ones for each player."""
-    game, state = game_state
+    _, state = game_state
     for player in range(6):
         obs = obs_to_vector(state, player)
         own_card_bits = obs[:40]
@@ -49,7 +49,7 @@ def test_obs_own_cards_set(game_state):
 
 def test_obs_player_position_onehot(game_state):
     """Player position one-hot [157:163] must have exactly one 1."""
-    game, state = game_state
+    _, state = game_state
     for player in range(6):
         obs = obs_to_vector(state, player)
         position_bits = obs[157:163]
@@ -59,7 +59,7 @@ def test_obs_player_position_onehot(game_state):
 
 def test_obs_team_membership(game_state):
     """Team membership [163:169]: my team members should be 1, opponents 0."""
-    game, state = game_state
+    _, state = game_state
     from engine.game_state import team_of
 
     for player in range(6):

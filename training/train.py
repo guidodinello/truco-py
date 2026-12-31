@@ -244,7 +244,7 @@ class CheckpointCallback:
 
 def _graft_aux_heads(model: MaskablePPO) -> None:
     """Add envido/flor heads to an existing policy that was saved without them."""
-    import torch.nn as nn
+    from torch import nn
 
     p = model.policy
     latent_dim = p.mlp_extractor.latent_dim_pi
@@ -275,7 +275,7 @@ def _load_checkpoint_unchecked(path: str, vec_env, aux_heads: bool) -> MaskableP
       saved=TrucoActorCriticPolicy, aux_heads=False → load + strip heads (not supported;
                                                        just load with custom_objects)
     """
-    _kwargs = dict(env=vec_env, verbose=1, tensorboard_log=str(LOG_DIR), device="auto")
+    _kwargs = {"env": vec_env, "verbose": 1, "tensorboard_log": str(LOG_DIR), "device": "auto"}
 
     if aux_heads:
         # Try loading as TrucoActorCriticPolicy (checkpoint already has aux heads)
@@ -412,7 +412,7 @@ def train(
             tensorboard_log=str(LOG_DIR),
             seed=seed,
             device="auto",
-            policy_kwargs=dict(net_arch=[256, 256]),
+            policy_kwargs={"net_arch": [256, 256]},
         )
 
     # Separate optimizer for auxiliary heads (lower LR to not disturb PPO trunk)
