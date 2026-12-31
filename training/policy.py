@@ -17,8 +17,8 @@ generalises to the full bidding decisions.
 """
 
 import torch as th
-import torch.nn as nn
 from sb3_contrib.common.maskable.policies import MaskableActorCriticPolicy
+from torch import nn
 
 
 class TrucoActorCriticPolicy(MaskableActorCriticPolicy):

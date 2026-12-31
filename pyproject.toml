@@ -34,7 +34,7 @@ cpu = ["torch>=2.3,<2.12"]
 
 [dependency-groups]
 dev = [
-    "ruff>=0.9",
+    "ruff>=0.17",
     "mypy>=1.13",
     "pre-commit>=4.0",
     "pytest>=8.0",
@@ -43,19 +43,14 @@ dev = [
 cu128 = ["torch>=2.3,<2.12"]
 
 [tool.ruff]
-target-version = "py314"
 line-length = 100
 exclude = ["*.ipynb"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM", "TID251", "RUF100", "BLE001"]
-ignore = ["SIM108"]  # ternary not always clearer
+extend-select = ["A003", "ASYNC", "B", "F", "RUF006", "TID251"]
 
 [tool.ruff.lint.flake8-tidy-imports.banned-api]
 "__future__.annotations".msg = "Python 3.14 already evaluates annotations lazily (PEP 649)."
-
-[tool.ruff.lint.per-file-ignores]
-"scripts/pretrain_bc.py" = ["E501"]  # CLI usage examples in docstring can't be line-wrapped
 
 [tool.ruff.lint.isort]
 known-first-party = ["engine", "agents", "training", "experimentos"]

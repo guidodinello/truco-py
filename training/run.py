@@ -54,9 +54,14 @@ EXIT_OK = 0
 EXIT_FROZEN = 3
 
 # PPO hyper-parameters that are not experiment variables (unchanged from exp 003/005).
-PPO_KWARGS: dict[str, Any] = dict(
-    n_steps=512, batch_size=2048, n_epochs=4, gamma=0.99, gae_lambda=0.95, clip_range=0.2
-)
+PPO_KWARGS: dict[str, Any] = {
+    "n_steps": 512,
+    "batch_size": 2048,
+    "n_epochs": 4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+}
 
 
 # ── provenance ────────────────────────────────────────────────────────────────
@@ -131,9 +136,12 @@ def build_vec_env(cfg: TrainConfig, server: InferenceServer | None) -> VecEnv:
 
 
 def build_model(cfg: TrainConfig, vec_env: VecEnv, resume_from: Path | None, steps: int):
-    common: dict[str, Any] = dict(
-        env=vec_env, device=cfg.device, tensorboard_log=str(cfg.tb_dir), verbose=1
-    )
+    common: dict[str, Any] = {
+        "env": vec_env,
+        "device": cfg.device,
+        "tensorboard_log": str(cfg.tb_dir),
+        "verbose": 1,
+    }
     if resume_from is not None:
         # Saved hyper-parameters, optimizer state and num_timesteps all come back from the zip;
         # only the env seed moves, so a resume doesn't replay the run's first episodes.

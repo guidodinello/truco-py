@@ -62,7 +62,5 @@ def test_train_bc_updates_the_whole_actor_and_reports_validation(ds):
     # exp 002 trained action_net only, on frozen random features; 009 trains everything
     assert any(k.startswith("mlp_extractor.policy_net") for k in changed)
     assert any(k.startswith("action_net") for k in changed)
-    assert any(
-        k.startswith("value_net") or k.startswith("mlp_extractor.value_net") for k in changed
-    )
+    assert any(k.startswith(("value_net", "mlp_extractor.value_net")) for k in changed)
     assert history[-1]["val_loss"] < 4.2  # below ln(65): it learned something on held-out games

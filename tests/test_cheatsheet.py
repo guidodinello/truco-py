@@ -1,5 +1,6 @@
 """The 3v3 probability cheat sheet (scripts/cheatsheet.py) quoted in docs/become-a-master.md."""
 
+import itertools
 from math import comb
 
 import pytest
@@ -41,9 +42,9 @@ def test_pico_odds_rise_with_clean_cards_and_fall_with_tapadas() -> None:
 def test_envido_odds_are_monotone() -> None:
     odds = envido_odds(5_000, seed=3)
     beaten = list(odds.beaten.values())
-    assert all(a >= b for a, b in zip(beaten, beaten[1:], strict=False))
+    assert all(a >= b for a, b in itertools.pairwise(beaten))
     own = list(odds.own_at_least.values())  # marks are 33, 30, 27: descending thresholds
-    assert all(a <= b for a, b in zip(own, own[1:], strict=False))
+    assert all(a <= b for a, b in itertools.pairwise(own))
 
 
 def test_render_has_all_three_tables() -> None:

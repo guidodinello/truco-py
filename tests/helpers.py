@@ -27,7 +27,7 @@ def tiny_model(seed: int = 0, **kwargs) -> MaskablePPO:
         device="cpu",
         seed=seed,
         verbose=0,
-        policy_kwargs=dict(net_arch=[32, 32]),
+        policy_kwargs={"net_arch": [32, 32]},
         **kwargs,
     )
 
